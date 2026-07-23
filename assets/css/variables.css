@@ -1,0 +1,57 @@
+:root {
+
+  --color-primary: #FFFFFF;
+  --color-secondary: #D9D9D9;
+  --color-accent: #E30613;
+  --color-accent-dim: #8f0510;
+  --color-bg: #0B0B0B;
+  --color-surface: #111111;
+  --color-surface-2: #161616;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.16);
+  --color-muted: #8a8a8a;
+
+  --glow-accent: 0 0 40px rgba(227, 6, 19, 0.35);
+  --glow-accent-soft: 0 0 80px rgba(227, 6, 19, 0.18);
+  --gradient-surface: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0));
+  --gradient-fade: linear-gradient(180deg, transparent, var(--color-bg));
+
+  --font-display: 'Orbitron', 'Cairo', sans-serif;
+  --font-body: 'Inter', 'Cairo', sans-serif;
+  --font-arabic: 'Cairo', 'IBM Plex Sans Arabic', sans-serif;
+
+  --fs-xs: 0.8rem;
+  --fs-sm: 0.9rem;
+  --fs-base: 1rem;
+  --fs-md: 1.15rem;
+  --fs-lg: 1.4rem;
+  --fs-xl: clamp(1.8rem, 2.5vw, 2.4rem);
+  --fs-2xl: clamp(2.4rem, 4vw, 3.4rem);
+  --fs-hero: clamp(2.8rem, 6vw, 5.6rem);
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 7rem;
+  --space-3xl: 10rem;
+
+  --container-w: 1240px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 0.25s;
+  --dur-med: 0.5s;
+  --dur-slow: 0.9s;
+
+  --shadow-soft: 0 20px 60px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.35);
+
+  --mx: 50%;
+  --my: 50%;
+}
